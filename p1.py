@@ -11,7 +11,6 @@ CREATE TABLE IF NOT EXISTS chat_history (
     timestamp TEXT
 )
 """)
-
 conn.commit()
 def save_history(user_message, bot_response):
     timestamp = datetime.datetime.now().strftime("%d-%m-%Y %I:%M %p")
